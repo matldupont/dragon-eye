@@ -1,0 +1,27 @@
+{
+  "caseNumber": "518079",
+  "codename": "JERSEYDE-518079",
+  "dangerLevel": "Medium",
+  "status": "Sighted",
+  "addedOn": "2026-12-01",
+  "image": "./photo.jpg",
+  "photoPrompt": "The Jersey Devil, a strange winged creature about the size of a large dog, with a long horse-like head, small curved horns, leathery bat wings folded at its sides, thin hooved legs and a long forked tail, perched on a fallen log in a foggy pine forest of the New Jersey Pine Barrens.",
+  "en": {
+    "name": "Jersey Devil",
+    "description": "The Jersey Devil is a winged creature said to haunt the Pine Barrens, a huge, misty forest of pines and cedar swamps in southern New Jersey. Witnesses describe a head like a horse's, small horns, leathery bat wings, hooves and a long forked tail, along with a piercing shriek that echoes through the trees at night. Local legend says it was born near Leeds Point in 1735 and flew off into the woods, where it has lived ever since. In one wild week of January 1909, thousands of people across New Jersey and Pennsylvania reported strange hoofprints in the snow, and some schools and mills even closed. Agency note: skeptics blame owls and sandhill cranes, but no agent has ever explained those rooftop hoofprints.",
+    "alias": "Leeds Devil",
+    "location": "Pine Barrens, New Jersey",
+    "region": "New Jersey, USA",
+    "type": "Winged Creature",
+    "firstSighting": "1735 (legend); famous wave of sightings in 1909"
+  },
+  "fr": {
+    "name": "Diable du New Jersey",
+    "description": "Le Diable du New Jersey est une créature ailée qui hanterait les Pine Barrens, une immense forêt brumeuse de pins et de marais à cèdres dans le sud du New Jersey. Les témoins décrivent une tête semblable à celle d'un cheval, de petites cornes, des ailes de chauve-souris en cuir, des sabots et une longue queue fourchue, sans oublier un cri perçant qui résonne entre les arbres la nuit. D'après la légende locale, il serait né près de Leeds Point en 1735 avant de s'envoler vers les bois, où il vivrait depuis. Pendant une semaine folle de janvier 1909, des milliers de personnes du New Jersey et de Pennsylvanie ont signalé d'étranges empreintes de sabots dans la neige, au point que certaines écoles et usines ont fermé leurs portes. Note de l'agence : les sceptiques accusent les hiboux et les grues du Canada, mais aucun agent n'a jamais pu expliquer ces traces de sabots sur les toits.",
+    "alias": "Diable de Leeds",
+    "location": "Pine Barrens, New Jersey",
+    "region": "New Jersey, États-Unis",
+    "type": "Créature ailée",
+    "firstSighting": "1735 (légende) ; célèbre vague d'observations en 1909"
+  }
+}
