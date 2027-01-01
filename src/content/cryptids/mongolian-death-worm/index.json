@@ -1,0 +1,27 @@
+{
+  "caseNumber": "277693",
+  "codename": "MONGOLIA-277693",
+  "dangerLevel": "High",
+  "status": "Under Investigation",
+  "addedOn": "2027-01-01",
+  "image": "./photo.jpg",
+  "photoPrompt": "The Mongolian Death Worm, a thick, smooth, sausage-shaped giant worm about as long as an adult's arm, dark red-brown and ringed with soft segments, with two blunt ends and no eyes, legs or fur, rising halfway out of a rippled sand dune in the wide, empty Gobi Desert with low rocky hills in the distance.",
+  "en": {
+    "name": "Mongolian Death Worm",
+    "description": "The Mongolian Death Worm is a mysterious creature said to live beneath the sands of the Gobi Desert. Storytellers describe a fat, dark red worm about as long as your arm, with no legs and no visible eyes, so smooth that it is hard to tell its head from its tail. It is said to spend most of its time underground, pushing up waves of sand as it tunnels, and legend claims it can spray venom or even zap its targets with electricity from a distance. In the early 1990s, explorer Ivan Mackerle built a motor-powered \"thumper\" to drum on the desert floor and lure it to the surface, but the worm never showed up. Agency note: some investigators suspect the real culprit is the Tartar sand boa, a harmless burrowing snake, but if the sand starts to ripple, step back anyway.",
+    "alias": "Olgoi-Khorkhoi, Intestine Worm",
+    "location": "Gobi Desert, Mongolia",
+    "region": "Mongolia",
+    "type": "Giant Worm",
+    "firstSighting": "Unknown (traditional Mongolian legend); described to explorer Roy Chapman Andrews in 1922"
+  },
+  "fr": {
+    "name": "Ver de la mort mongol",
+    "description": "Le ver de la mort mongol est une créature mystérieuse qui vivrait sous les sables du désert de Gobi. Les conteurs parlent d'un gros ver rouge foncé, long comme un bras, sans pattes ni yeux visibles, et si lisse qu'on distingue mal sa tête de sa queue. Il passerait le plus clair de son temps sous terre, soulevant des vagues de sable sur son passage, et la légende raconte qu'il peut cracher du venin ou même envoyer des décharges électriques à distance. Au début des années 1990, l'explorateur Ivan Mackerle a fabriqué une machine à moteur qui martelait le sol du désert pour l'attirer à la surface, mais le ver ne s'est jamais montré. Note de l'agence : certains enquêteurs soupçonnent plutôt le boa des sables tartare, un serpent fouisseur inoffensif, mais si le sable se met à onduler, reculez quand même.",
+    "alias": "Olgoï-Khorkhoï, Ver-intestin",
+    "location": "Désert de Gobi, Mongolie",
+    "region": "Mongolie",
+    "type": "Ver géant",
+    "firstSighting": "Inconnue (légende traditionnelle mongole) ; décrit à l'explorateur Roy Chapman Andrews en 1922"
+  }
+}
